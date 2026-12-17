@@ -4,3 +4,4 @@ Git glossary
 > Branch: a separate line of work
 > Pull request: a request to review and merge changes
 > Merge: combining changes from one branch into another
+> 
